@@ -1,0 +1,52 @@
+$[mp := "generated/routes/" + page.name + ".json"]$[d := inject(mp)]<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$[html_escape(d.title)] — Newton Physics</title>
+<meta name="description" content="$[attr_escape(d.description)]">
+<meta name="generator" content="Nift">
+<link rel="canonical" href="$[attr_escape(d.canonical)]">
+<link rel="stylesheet" href="$[d.root]assets/agent.css">
+<script>(()=>{try{const t=localStorage.getItem('nift-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}})()</script>
+</head>
+<body data-root="$[attr_escape(d.root)]">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="topbar">
+  <button class="icon-btn nav-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+  <a class="brand" href="$[d.root]index.html"><strong>Newton Physics</strong><span>Documentation</span></a>
+  <div class="top-actions">
+    <button class="icon-btn search-open" type="button" aria-haspopup="dialog" aria-controls="search-dialog">Search <kbd>/</kbd></button>
+    <button class="icon-btn theme-toggle" type="button" aria-label="Toggle colour theme">◐</button>
+    <a class="top-link" href="https://github.com/newton-physics/newton" target="_blank" rel="noreferrer">GitHub ↗</a>
+  </div>
+</header>
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Documentation navigation">
+    <nav id="site-nav" data-nav-url="$[d.root]data/nav.json" aria-label="Table of contents">
+      <noscript><p><a href="$[d.root]index.html">Newton Physics documentation index</a></p></noscript>
+    </nav>
+  </aside>
+  <main id="main-content" class="main">
+    <article class="prose">$[d.body]</article>
+@if(d.toc.size() > 0){    <aside class="page-toc" aria-label="On this page"><p class="toc-title">On this page</p>@for(h : d.toc){<a href="#$[attr_escape(h.id)]">$[html_escape(h.text)]</a>}</aside>}
+    <footer class="doc-footer">
+      <p>Newton Physics documentation · CC-BY-4.0 · source at <a href="https://github.com/newton-physics/newton">newton-physics/newton</a> · version 1.10.0.dev0 · experimental Nift migration</p>
+      <p><a href="$[d.root]index.html">Documentation home</a> · <a href="$[d.root]search.html">Search</a> · <a href="$[d.root]genindex.html">Index</a></p>
+    </footer>
+  </main>
+</div>
+<dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title">
+  <div class="search-panel">
+    <div class="search-head"><h2 id="search-title">Search documentation</h2><button class="icon-btn search-close" type="button" aria-label="Close search">×</button></div>
+    <input id="search-input" class="search-input" type="search" placeholder="Type to search..." autocomplete="off" aria-label="Search documentation">
+    <div id="search-results" class="search-results" role="listbox"></div>
+    <p id="search-status" class="search-status" aria-live="polite"></p>
+  </div>
+</dialog>
+@if(d.has_math){<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>}
+@if(d.has_mermaid){<script defer src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script><script defer src="$[d.root]_static/mermaid-nbsphinx.js"></script>}
+<script src="$[d.root]assets/agent.js" defer></script>
+<div hidden aria-hidden="true">@content</div>
+</body>
+</html>

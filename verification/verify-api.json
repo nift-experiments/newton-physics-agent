@@ -1,0 +1,11 @@
+{
+  "baseline_api_pages": 243,
+  "output_api_pages": 243,
+  "symbols_baseline": 3122,
+  "symbols_output": 3122,
+  "missing_symbols": 0,
+  "extra_symbols": 0,
+  "signature_mismatches": 0,
+  "missing_sample": [],
+  "mismatch_sample": []
+}

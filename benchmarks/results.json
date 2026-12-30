@@ -1,0 +1,374 @@
+{
+  "project": "newton",
+  "host": "g6-dedicated-4 4vCPU/8GiB us-sea",
+  "date": "2026-12-30T08:53:22Z",
+  "upstream": {
+    "sphinx_cold_seconds": 405.97,
+    "sphinx_cold_peak_rss_mib": 1381.81,
+    "output": {
+      "files": 669,
+      "bytes": 52452204,
+      "html_pages": 298,
+      "js_bytes": 1222899,
+      "js_files": 15,
+      "css_bytes": 516331,
+      "top_js": [
+        [
+          "searchindex.js",
+          970488
+        ],
+        [
+          "_static/scripts/fontawesome.js",
+          89504
+        ],
+        [
+          "_static/scripts/bootstrap.js",
+          81458
+        ],
+        [
+          "_static/searchtools.js",
+          21782
+        ],
+        [
+          "_static/scripts/pydata-sphinx-theme.js",
+          16493
+        ],
+        [
+          "_static/clipboard.min.js",
+          9031
+        ],
+        [
+          "_static/copybutton.js",
+          8467
+        ],
+        [
+          "_static/sphinx_highlight.js",
+          5123
+        ],
+        [
+          "_static/language_data.js",
+          4598
+        ],
+        [
+          "_static/doctools.js",
+          4322
+        ]
+      ]
+    }
+  },
+  "faithful": {
+    "cold_nift_stages_only": {
+      "n": 3,
+      "median": 22.9372,
+      "min": 22.7738,
+      "max": 23.392,
+      "samples": [
+        22.7738,
+        22.9372,
+        23.392
+      ]
+    },
+    "warm_nochange_nift_stages_only": {
+      "n": 3,
+      "median": 22.6963,
+      "min": 22.5755,
+      "max": 22.7601,
+      "samples": [
+        22.5755,
+        22.6963,
+        22.7601
+      ]
+    },
+    "cold_breakdown": [
+      {
+        "prep_all": 23.2622,
+        "prep_extract": null,
+        "nift": 0.1298,
+        "prep_rss": 79.59,
+        "nift_rss": 18.58
+      },
+      {
+        "prep_all": 22.804,
+        "prep_extract": null,
+        "nift": 0.1332,
+        "prep_rss": 79.43,
+        "nift_rss": 18.54
+      },
+      {
+        "prep_all": 22.6454,
+        "prep_extract": null,
+        "nift": 0.1284,
+        "prep_rss": 79.43,
+        "nift_rss": 18.14
+      }
+    ],
+    "nift_nochange": {
+      "n": 5,
+      "median": 0.1349,
+      "min": 0.1308,
+      "max": 0.1402,
+      "samples": [
+        0.1308,
+        0.1317,
+        0.1349,
+        0.1393,
+        0.1402
+      ]
+    },
+    "complete_cold_with_sphinx": 428.91,
+    "complete_warm_with_sphinx_if_full": 428.67,
+    "output": {
+      "files": 663,
+      "bytes": 50968801,
+      "html_pages": 298,
+      "js_bytes": 1220119,
+      "js_files": 14,
+      "css_bytes": 466980,
+      "top_js": [
+        [
+          "searchindex.js",
+          970488
+        ],
+        [
+          "_static/scripts/fontawesome.js",
+          89504
+        ],
+        [
+          "_static/scripts/bootstrap.js",
+          81458
+        ],
+        [
+          "_static/searchtools.js",
+          21782
+        ],
+        [
+          "_static/scripts/pydata-sphinx-theme.js",
+          16493
+        ],
+        [
+          "_static/clipboard.min.js",
+          9031
+        ],
+        [
+          "_static/copybutton.js",
+          8467
+        ],
+        [
+          "_static/sphinx_highlight.js",
+          5123
+        ],
+        [
+          "_static/language_data.js",
+          4598
+        ],
+        [
+          "_static/doctools.js",
+          4322
+        ]
+      ]
+    },
+    "template_edit_nift": {
+      "n": 5,
+      "median": 0.1369,
+      "min": 0.134,
+      "max": 0.1438,
+      "samples": [
+        0.134,
+        0.1359,
+        0.1369,
+        0.1422,
+        0.1438
+      ]
+    },
+    "content_edit_nift_only": {
+      "n": 3,
+      "median": 0.1379,
+      "min": 0.1356,
+      "max": 0.1398,
+      "samples": [
+        0.1356,
+        0.1379,
+        0.1398
+      ]
+    },
+    "targeted_guide": {
+      "n": 5,
+      "median": 0.0074,
+      "min": 0.0069,
+      "max": 0.008,
+      "samples": [
+        0.0069,
+        0.0071,
+        0.0074,
+        0.0078,
+        0.008
+      ]
+    },
+    "targeted_api": {
+      "n": 5,
+      "median": 0.0072,
+      "min": 0.007,
+      "max": 0.0075,
+      "samples": [
+        0.007,
+        0.0072,
+        0.0072,
+        0.0073,
+        0.0075
+      ]
+    }
+  },
+  "agent": {
+    "cold_nift_stages_only": {
+      "n": 3,
+      "median": 31.0965,
+      "min": 30.6922,
+      "max": 31.2012,
+      "samples": [
+        30.6922,
+        31.0965,
+        31.2012
+      ]
+    },
+    "warm_nochange_nift_stages_only": {
+      "n": 3,
+      "median": 31.079,
+      "min": 30.8189,
+      "max": 31.1589,
+      "samples": [
+        30.8189,
+        31.079,
+        31.1589
+      ]
+    },
+    "cold_breakdown": [
+      {
+        "prep_all": 30.5019,
+        "prep_extract": null,
+        "nift": 0.1903,
+        "prep_rss": 87.45,
+        "nift_rss": 18.39
+      },
+      {
+        "prep_all": 30.9028,
+        "prep_extract": null,
+        "nift": 0.1937,
+        "prep_rss": 87.1,
+        "nift_rss": 18.34
+      },
+      {
+        "prep_all": 31.0096,
+        "prep_extract": null,
+        "nift": 0.1916,
+        "prep_rss": 87.45,
+        "nift_rss": 18.23
+      }
+    ],
+    "nift_nochange": {
+      "n": 5,
+      "median": 0.2111,
+      "min": 0.2026,
+      "max": 0.2407,
+      "samples": [
+        0.2026,
+        0.2052,
+        0.2111,
+        0.2117,
+        0.2407
+      ]
+    },
+    "complete_cold_with_sphinx": 437.07,
+    "complete_warm_with_sphinx_if_full": 437.05,
+    "output": {
+      "files": 320,
+      "bytes": 18642603,
+      "html_pages": 296,
+      "js_bytes": 9283,
+      "js_files": 2,
+      "css_bytes": 28598,
+      "top_js": [
+        [
+          "assets/agent.js",
+          6242
+        ],
+        [
+          "_static/mermaid-nbsphinx.js",
+          3041
+        ]
+      ]
+    },
+    "template_edit_nift": {
+      "n": 5,
+      "median": 0.2078,
+      "min": 0.207,
+      "max": 0.211,
+      "samples": [
+        0.207,
+        0.2076,
+        0.2078,
+        0.2101,
+        0.211
+      ]
+    },
+    "content_edit_nift_only": {
+      "n": 3,
+      "median": 0.2071,
+      "min": 0.2036,
+      "max": 0.2214,
+      "samples": [
+        0.2036,
+        0.2071,
+        0.2214
+      ]
+    },
+    "search_index_stage": {
+      "n": 2,
+      "median": 7.7644,
+      "min": 7.7483,
+      "max": 7.7805,
+      "samples": [
+        7.7483,
+        7.7805
+      ]
+    },
+    "targeted_guide": {
+      "n": 5,
+      "median": 0.0083,
+      "min": 0.0082,
+      "max": 0.009,
+      "samples": [
+        0.0082,
+        0.0083,
+        0.0083,
+        0.0087,
+        0.009
+      ]
+    },
+    "targeted_api": {
+      "n": 5,
+      "median": 0.008,
+      "min": 0.0075,
+      "max": 0.0082,
+      "samples": [
+        0.0075,
+        0.0076,
+        0.008,
+        0.008,
+        0.0082
+      ]
+    },
+    "initial_js": {
+      "initial_js_bytes": 9283,
+      "scripts": [
+        [
+          "_static/mermaid-nbsphinx.js",
+          3041
+        ],
+        [
+          "assets/agent.js",
+          6242
+        ]
+      ]
+    }
+  }
+}

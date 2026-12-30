@@ -1,0 +1,10 @@
+{
+  "project": "Newton Physics",
+  "variant": "agent",
+  "upstream_repo": "https://github.com/newton-physics/newton",
+  "upstream_commit": "59871638a8bf8c8a13b8cd3fe25c4a8b1d5809ca",
+  "documentation_version": "1.10.0.dev0",
+  "kind": "Sphinx / Python / Warp API documentation",
+  "licences": "Apache-2.0 experiment code; upstream docs CC-BY-4.0",
+  "experiment": "Operation Imagineering (unofficial Nift Labs experiment)"
+}

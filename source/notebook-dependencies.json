@@ -1,0 +1,6 @@
+{
+  "newton_commit": "59871638a8bf8c8a13b8cd3fe25c4a8b1d5809ca",
+  "package_versions": {"warp-lang": "1.20.0", "usd-core": "26.11", "numpy": "2.3.x"},
+  "execution_config": {"device": "cpu", "NEWTON_SPHINX_BUILD": "1", "timeout_seconds": 1200},
+  "hardware_assumptions": ["CPU-only Linux x86_64 benchmark host; no NVIDIA CUDA driver"]
+}

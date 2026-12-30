@@ -1,0 +1,1479 @@
+{
+  "tracked": [
+    {
+      "name": "api/_generated/newton.Axis",
+      "title": "newton.Axis",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.AxisType",
+      "title": "newton.AxisType",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.BodyFlags",
+      "title": "newton.BodyFlags",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.CameraLensType",
+      "title": "newton.CameraLensType",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.CollisionPipeline",
+      "title": "newton.CollisionPipeline",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.CollisionSubstepScheduler",
+      "title": "newton.CollisionSubstepScheduler",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.Contacts",
+      "title": "newton.Contacts",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.Control",
+      "title": "newton.Control",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.Gaussian",
+      "title": "newton.Gaussian",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.GeoType",
+      "title": "newton.GeoType",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.Heightfield",
+      "title": "newton.Heightfield",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.JointTargetMode",
+      "title": "newton.JointTargetMode",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.JointType",
+      "title": "newton.JointType",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.Mesh",
+      "title": "newton.Mesh",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.Model",
+      "title": "newton.Model",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ModelBuilder",
+      "title": "newton.ModelBuilder",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ModelFlags",
+      "title": "newton.ModelFlags",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.NewtonDeprecationWarning",
+      "title": "newton.NewtonDeprecationWarning",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.NewtonWarning",
+      "title": "newton.NewtonWarning",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ParticleFlags",
+      "title": "newton.ParticleFlags",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.Rod",
+      "title": "newton.Rod",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.SDF",
+      "title": "newton.SDF",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ShapeFlags",
+      "title": "newton.ShapeFlags",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ShapeFrictionMode",
+      "title": "newton.ShapeFrictionMode",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.State",
+      "title": "newton.State",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.StateFlags",
+      "title": "newton.StateFlags",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.TendonGuide",
+      "title": "newton.TendonGuide",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.TendonGuideFlags",
+      "title": "newton.TendonGuideFlags",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.TendonGuideType",
+      "title": "newton.TendonGuideType",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.TetMesh",
+      "title": "newton.TetMesh",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.Actuator",
+      "title": "newton.actuators.Actuator",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ActuatorControlBase",
+      "title": "newton.actuators.ActuatorControlBase",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ActuatorControlNeuralGRU",
+      "title": "newton.actuators.ActuatorControlNeuralGRU",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ActuatorControlNeuralLSTM",
+      "title": "newton.actuators.ActuatorControlNeuralLSTM",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ActuatorControlNeuralMLP",
+      "title": "newton.actuators.ActuatorControlNeuralMLP",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ActuatorControlPD",
+      "title": "newton.actuators.ActuatorControlPD",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ActuatorControlPID",
+      "title": "newton.actuators.ActuatorControlPID",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ActuatorParsed",
+      "title": "newton.actuators.ActuatorParsed",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ActuatorSensorBase",
+      "title": "newton.actuators.ActuatorSensorBase",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ActuatorSensorEncoder",
+      "title": "newton.actuators.ActuatorSensorEncoder",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ClampingBase",
+      "title": "newton.actuators.ClampingBase",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ClampingCurrentDuty",
+      "title": "newton.actuators.ClampingCurrentDuty",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ClampingEffortSpeed",
+      "title": "newton.actuators.ClampingEffortSpeed",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ClampingMaxEffort",
+      "title": "newton.actuators.ClampingMaxEffort",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ClampingPositionBased",
+      "title": "newton.actuators.ClampingPositionBased",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.CommandInterfaceBase",
+      "title": "newton.actuators.CommandInterfaceBase",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.CommandInterfaceDelay",
+      "title": "newton.actuators.CommandInterfaceDelay",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.ComponentKind",
+      "title": "newton.actuators.ComponentKind",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.JointSpaceResponse",
+      "title": "newton.actuators.JointSpaceResponse",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.MotorDC",
+      "title": "newton.actuators.MotorDC",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.OutputSpace",
+      "title": "newton.actuators.OutputSpace",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.PowerSupplyBase",
+      "title": "newton.actuators.PowerSupplyBase",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.PowerSupplyBattery",
+      "title": "newton.actuators.PowerSupplyBattery",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.PowerSupplyDCSource",
+      "title": "newton.actuators.PowerSupplyDCSource",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.SchemaNames",
+      "title": "newton.actuators.SchemaNames",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.TransmissionBase",
+      "title": "newton.actuators.TransmissionBase",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.TransmissionDirect",
+      "title": "newton.actuators.TransmissionDirect",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.TransmissionFixed",
+      "title": "newton.actuators.TransmissionFixed",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.get_actuator_schemas",
+      "title": "newton.actuators.get_actuator_schemas",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.parse_actuator_prim",
+      "title": "newton.actuators.parse_actuator_prim",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.actuators.register_actuator_component",
+      "title": "newton.actuators.register_actuator_component",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.controllers.ControllerBase",
+      "title": "newton.controllers.ControllerBase",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.controllers.ControllerDifferentialIK",
+      "title": "newton.controllers.ControllerDifferentialIK",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.controllers.ControllerDifferentialIKModelFree",
+      "title": "newton.controllers.ControllerDifferentialIKModelFree",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.controllers.ControllerJointImpedance",
+      "title": "newton.controllers.ControllerJointImpedance",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.controllers.ControllerJointImpedanceModelFree",
+      "title": "newton.controllers.ControllerJointImpedanceModelFree",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.controllers.ControllerOperationalSpace",
+      "title": "newton.controllers.ControllerOperationalSpace",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.controllers.ControllerOperationalSpaceModelFree",
+      "title": "newton.controllers.ControllerOperationalSpaceModelFree",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.controllers.DifferentialIKMethod",
+      "title": "newton.controllers.DifferentialIKMethod",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.eval_fk",
+      "title": "newton.eval_fk",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.eval_ik",
+      "title": "newton.eval_ik",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.eval_inverse_dynamics_force",
+      "title": "newton.eval_inverse_dynamics_force",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.eval_inverse_dynamics_passive",
+      "title": "newton.eval_inverse_dynamics_passive",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.eval_jacobian",
+      "title": "newton.eval_jacobian",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.eval_mass_matrix",
+      "title": "newton.eval_mass_matrix",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.eval_mimic",
+      "title": "newton.eval_mimic",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.eval_rigid_contact_kinematics",
+      "title": "newton.eval_rigid_contact_kinematics",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.BroadPhaseAllPairs",
+      "title": "newton.geometry.BroadPhaseAllPairs",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.BroadPhaseExplicit",
+      "title": "newton.geometry.BroadPhaseExplicit",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.BroadPhaseSAP",
+      "title": "newton.geometry.BroadPhaseSAP",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.DeformableVisualMesh",
+      "title": "newton.geometry.DeformableVisualMesh",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.DeformableVisuals",
+      "title": "newton.geometry.DeformableVisuals",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.HydroelasticSDF",
+      "title": "newton.geometry.HydroelasticSDF",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.MaterialPairProperties",
+      "title": "newton.geometry.MaterialPairProperties",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.NarrowPhase",
+      "title": "newton.geometry.NarrowPhase",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.ParticleSurface",
+      "title": "newton.geometry.ParticleSurface",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.TriMeshCollisionInfo",
+      "title": "newton.geometry.TriMeshCollisionInfo",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.collide_box_box",
+      "title": "newton.geometry.collide_box_box",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.collide_capsule_box",
+      "title": "newton.geometry.collide_capsule_box",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.collide_capsule_capsule",
+      "title": "newton.geometry.collide_capsule_capsule",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.collide_plane_box",
+      "title": "newton.geometry.collide_plane_box",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.collide_plane_capsule",
+      "title": "newton.geometry.collide_plane_capsule",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.collide_plane_cylinder",
+      "title": "newton.geometry.collide_plane_cylinder",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.collide_plane_ellipsoid",
+      "title": "newton.geometry.collide_plane_ellipsoid",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.collide_plane_sphere",
+      "title": "newton.geometry.collide_plane_sphere",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.collide_sphere_box",
+      "title": "newton.geometry.collide_sphere_box",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.collide_sphere_capsule",
+      "title": "newton.geometry.collide_sphere_capsule",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.collide_sphere_cylinder",
+      "title": "newton.geometry.collide_sphere_cylinder",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.collide_sphere_sphere",
+      "title": "newton.geometry.collide_sphere_sphere",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.compute_inertia_shape",
+      "title": "newton.geometry.compute_inertia_shape",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.compute_offset_mesh",
+      "title": "newton.geometry.compute_offset_mesh",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.create_empty_sdf_data",
+      "title": "newton.geometry.create_empty_sdf_data",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.extract_particle_surface",
+      "title": "newton.geometry.extract_particle_surface",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.sdf_box",
+      "title": "newton.geometry.sdf_box",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.sdf_capsule",
+      "title": "newton.geometry.sdf_capsule",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.sdf_cone",
+      "title": "newton.geometry.sdf_cone",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.sdf_cylinder",
+      "title": "newton.geometry.sdf_cylinder",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.sdf_mesh",
+      "title": "newton.geometry.sdf_mesh",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.sdf_plane",
+      "title": "newton.geometry.sdf_plane",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.sdf_sphere",
+      "title": "newton.geometry.sdf_sphere",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.geometry.transform_inertia",
+      "title": "newton.geometry.transform_inertia",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ik.IKJacobianType",
+      "title": "newton.ik.IKJacobianType",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ik.IKObjective",
+      "title": "newton.ik.IKObjective",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ik.IKObjectiveJointLimit",
+      "title": "newton.ik.IKObjectiveJointLimit",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ik.IKObjectivePosition",
+      "title": "newton.ik.IKObjectivePosition",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ik.IKObjectiveRotation",
+      "title": "newton.ik.IKObjectiveRotation",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ik.IKOptimizer",
+      "title": "newton.ik.IKOptimizer",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ik.IKOptimizerLBFGS",
+      "title": "newton.ik.IKOptimizerLBFGS",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ik.IKOptimizerLM",
+      "title": "newton.ik.IKOptimizerLM",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ik.IKSampler",
+      "title": "newton.ik.IKSampler",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.ik.IKSolver",
+      "title": "newton.ik.IKSolver",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.intersect_ray",
+      "title": "newton.intersect_ray",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.boltzmann",
+      "title": "newton.math.boltzmann",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.leaky_max",
+      "title": "newton.math.leaky_max",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.leaky_min",
+      "title": "newton.math.leaky_min",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.normalize_with_norm",
+      "title": "newton.math.normalize_with_norm",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.orthonormal_basis",
+      "title": "newton.math.orthonormal_basis",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.quat_between_axes",
+      "title": "newton.math.quat_between_axes",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.quat_between_vectors_robust",
+      "title": "newton.math.quat_between_vectors_robust",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.quat_decompose",
+      "title": "newton.math.quat_decompose",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.quat_velocity",
+      "title": "newton.math.quat_velocity",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.safe_div",
+      "title": "newton.math.safe_div",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.smooth_max",
+      "title": "newton.math.smooth_max",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.smooth_min",
+      "title": "newton.math.smooth_min",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.transform_twist",
+      "title": "newton.math.transform_twist",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.transform_wrench",
+      "title": "newton.math.transform_wrench",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.vec_abs",
+      "title": "newton.math.vec_abs",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.vec_allclose",
+      "title": "newton.math.vec_allclose",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.vec_inside_limits",
+      "title": "newton.math.vec_inside_limits",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.vec_leaky_max",
+      "title": "newton.math.vec_leaky_max",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.vec_leaky_min",
+      "title": "newton.math.vec_leaky_min",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.vec_max",
+      "title": "newton.math.vec_max",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.vec_min",
+      "title": "newton.math.vec_min",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.math.velocity_at_point",
+      "title": "newton.math.velocity_at_point",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.selection.ArticulationView",
+      "title": "newton.selection.ArticulationView",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.selection.DeformableCurveView",
+      "title": "newton.selection.DeformableCurveView",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.selection.DeformablePointSetView",
+      "title": "newton.selection.DeformablePointSetView",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.selection.DeformableSurfaceView",
+      "title": "newton.selection.DeformableSurfaceView",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.selection.DeformableVolumeView",
+      "title": "newton.selection.DeformableVolumeView",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.sensors.SensorCamera",
+      "title": "newton.sensors.SensorCamera",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.sensors.SensorContact",
+      "title": "newton.sensors.SensorContact",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.sensors.SensorFrameTransform",
+      "title": "newton.sensors.SensorFrameTransform",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.sensors.SensorIMU",
+      "title": "newton.sensors.SensorIMU",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.sensors.SensorTactile",
+      "title": "newton.sensors.SensorTactile",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.solvers.SolverBase",
+      "title": "newton.solvers.SolverBase",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.solvers.SolverFeatherstone",
+      "title": "newton.solvers.SolverFeatherstone",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.solvers.SolverImplicitMPM",
+      "title": "newton.solvers.SolverImplicitMPM",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.solvers.SolverKamino",
+      "title": "newton.solvers.SolverKamino",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.solvers.SolverMuJoCo",
+      "title": "newton.solvers.SolverMuJoCo",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.solvers.SolverSemiImplicit",
+      "title": "newton.solvers.SolverSemiImplicit",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.solvers.SolverSteel",
+      "title": "newton.solvers.SolverSteel",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.solvers.SolverStyle3D",
+      "title": "newton.solvers.SolverStyle3D",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.solvers.SolverVBD",
+      "title": "newton.solvers.SolverVBD",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.solvers.SolverXPBD",
+      "title": "newton.solvers.SolverXPBD",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.MassAPIValues",
+      "title": "newton.usd.MassAPIValues",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.MassInputBody",
+      "title": "newton.usd.MassInputBody",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.MassInputCollider",
+      "title": "newton.usd.MassInputCollider",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.PrimType",
+      "title": "newton.usd.PrimType",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.SchemaResolver",
+      "title": "newton.usd.SchemaResolver",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.SchemaResolverMjc",
+      "title": "newton.usd.SchemaResolverMjc",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.SchemaResolverNewton",
+      "title": "newton.usd.SchemaResolverNewton",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.SchemaResolverPhysx",
+      "title": "newton.usd.SchemaResolverPhysx",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.find_deformable_visual_prims",
+      "title": "newton.usd.find_deformable_visual_prims",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.find_tetmesh_prims",
+      "title": "newton.usd.find_tetmesh_prims",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_attribute",
+      "title": "newton.usd.get_attribute",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_attributes_in_namespace",
+      "title": "newton.usd.get_attributes_in_namespace",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_custom_attribute_declarations",
+      "title": "newton.usd.get_custom_attribute_declarations",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_custom_attribute_values",
+      "title": "newton.usd.get_custom_attribute_values",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_deformable_bind_pose",
+      "title": "newton.usd.get_deformable_bind_pose",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_float",
+      "title": "newton.usd.get_float",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_gprim_axis",
+      "title": "newton.usd.get_gprim_axis",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_mesh",
+      "title": "newton.usd.get_mesh",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_physics_scenes",
+      "title": "newton.usd.get_physics_scenes",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_quat",
+      "title": "newton.usd.get_quat",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_scale",
+      "title": "newton.usd.get_scale",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_tetmesh",
+      "title": "newton.usd.get_tetmesh",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.get_transform",
+      "title": "newton.usd.get_transform",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.has_applied_api_schema",
+      "title": "newton.usd.has_applied_api_schema",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.has_attribute",
+      "title": "newton.usd.has_attribute",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.resolve_mass_properties",
+      "title": "newton.usd.resolve_mass_properties",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.type_to_warp",
+      "title": "newton.usd.type_to_warp",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.usd.value_to_warp",
+      "title": "newton.usd.value_to_warp",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.ColorSpace",
+      "title": "newton.utils.ColorSpace",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.EventTracer",
+      "title": "newton.utils.EventTracer",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.MeshAdjacency",
+      "title": "newton.utils.MeshAdjacency",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.MeshAdjacencyData",
+      "title": "newton.utils.MeshAdjacencyData",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.bourke_color_map",
+      "title": "newton.utils.bourke_color_map",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.color_graph",
+      "title": "newton.utils.color_graph",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.color_linear_to_srgb",
+      "title": "newton.utils.color_linear_to_srgb",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.color_srgb_to_linear",
+      "title": "newton.utils.color_srgb_to_linear",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.compute_world_offsets",
+      "title": "newton.utils.compute_world_offsets",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.download_asset",
+      "title": "newton.utils.download_asset",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.event_scope",
+      "title": "newton.utils.event_scope",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.load_texture",
+      "title": "newton.utils.load_texture",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.normalize_texture",
+      "title": "newton.utils.normalize_texture",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.plot_graph",
+      "title": "newton.utils.plot_graph",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.rasterize_mesh_to_heightfield",
+      "title": "newton.utils.rasterize_mesh_to_heightfield",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.remesh_mesh",
+      "title": "newton.utils.remesh_mesh",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.run_benchmark",
+      "title": "newton.utils.run_benchmark",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.setup_console_logging",
+      "title": "newton.utils.setup_console_logging",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.solidify_mesh",
+      "title": "newton.utils.solidify_mesh",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.string_to_warp",
+      "title": "newton.utils.string_to_warp",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.validate_tet_mesh",
+      "title": "newton.utils.validate_tet_mesh",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.utils.validate_triangle_mesh",
+      "title": "newton.utils.validate_triangle_mesh",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.viewer.Layer",
+      "title": "newton.viewer.Layer",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.viewer.Picking",
+      "title": "newton.viewer.Picking",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.viewer.ViewerBase",
+      "title": "newton.viewer.ViewerBase",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.viewer.ViewerFile",
+      "title": "newton.viewer.ViewerFile",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.viewer.ViewerGL",
+      "title": "newton.viewer.ViewerGL",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.viewer.ViewerNull",
+      "title": "newton.viewer.ViewerNull",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.viewer.ViewerRTX",
+      "title": "newton.viewer.ViewerRTX",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.viewer.ViewerRerun",
+      "title": "newton.viewer.ViewerRerun",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.viewer.ViewerUSD",
+      "title": "newton.viewer.ViewerUSD",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/_generated/newton.viewer.ViewerViser",
+      "title": "newton.viewer.ViewerViser",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton",
+      "title": "newton",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_actuators",
+      "title": "newton.actuators",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_config",
+      "title": "newton.config",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_controllers",
+      "title": "newton.controllers",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_geometry",
+      "title": "newton.geometry",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_ik",
+      "title": "newton.ik",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_math",
+      "title": "newton.math",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_selection",
+      "title": "newton.selection",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_sensors",
+      "title": "newton.sensors",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_solvers",
+      "title": "newton.solvers",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_solvers_experimental",
+      "title": "newton.solvers.experimental",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_solvers_experimental_coupled",
+      "title": "newton.solvers.experimental.coupled",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_solvers_experimental_mpm_activity",
+      "title": "newton.solvers.experimental.mpm_activity",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_solvers_experimental_slots",
+      "title": "newton.solvers.experimental.slots",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_solvers_mujoco",
+      "title": "newton.solvers.mujoco",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_solvers_style3d",
+      "title": "newton.solvers.style3d",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_usd",
+      "title": "newton.usd",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_utils",
+      "title": "newton.utils",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "api/newton_viewer",
+      "title": "newton.viewer",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/actuators",
+      "title": "Actuators",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/articulations",
+      "title": "Articulations",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/collisions",
+      "title": "Collisions",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/conventions",
+      "title": "Conventions",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/coupling",
+      "title": "Coupled Solvers",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/custom_attributes",
+      "title": "Custom Attributes",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/deformable_objects",
+      "title": "Deformable Objects",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/deformable_selection",
+      "title": "Deformable Selection",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/determinism",
+      "title": "Deterministic Simulation",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/hydroelastic",
+      "title": "Hydroelastic Contacts",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/hydroelastic_tuning",
+      "title": "Hydroelastic Contacts Tuning",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/mass_inertia",
+      "title": "Mass and Inertia",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/selection",
+      "title": "Selection API",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/sensors",
+      "title": "Sensors",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/simulation_tuning",
+      "title": "Simulation Tuning",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/simulation_tuning_mujoco",
+      "title": "MuJoCo-Warp Contact Tuning",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/simulation_tuning_solvers",
+      "title": "Solver Tuning Reference",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/simulation_tuning_vbd",
+      "title": "VBD Tuning",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/sites",
+      "title": "Sites (Abstract Markers)",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/solver_observables",
+      "title": "Solver Observables",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/usd_parsing",
+      "title": "USD Parsing and Schema Resolver System",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "concepts/worlds",
+      "title": "Worlds",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "faq",
+      "title": "Frequently Asked Questions (FAQ)",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "genindex",
+      "title": "Index",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "guide/compatibility",
+      "title": "Compatibility and Support",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "guide/development",
+      "title": "Development",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "guide/diagnostics",
+      "title": "Logging and Warnings",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "guide/installation",
+      "title": "Installation",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "guide/overview",
+      "title": "Newton Physics Documentation",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "guide/performance",
+      "title": "Performance",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "guide/release",
+      "title": "Release Process",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "guide/review_guidelines",
+      "title": "Review Guidelines",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "guide/source_code_guidelines",
+      "title": "Source Code and Public API Guidelines",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "guide/tutorials",
+      "title": "Tutorials",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "guide/visualization",
+      "title": "Viewers and Debugging",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "index",
+      "title": "Newton Physics",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "integrations/index",
+      "title": "Integrations documentation moved",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "integrations/isaac-lab",
+      "title": "Isaac Lab documentation moved",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "integrations/mujoco",
+      "title": "MuJoCo documentation moved",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "lab/isaac-lab",
+      "title": "Isaac Lab Integration",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "migration",
+      "title": "warp.sim Migration Guide",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "py-modindex",
+      "title": "Python Module Index",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "search",
+      "title": "Search",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "solvers/index",
+      "title": "Solvers",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "solvers/kamino",
+      "title": "Kamino",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "solvers/mujoco",
+      "title": "MuJoCo Solver",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "solvers/steel",
+      "title": "Steel",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "solvers/style3d",
+      "title": "Style3D",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "solvers/vbd",
+      "title": "VBD",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "tendons",
+      "title": "Massless Routed Tendons",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "tutorials/00_introduction",
+      "title": "Introduction to Newton Physics",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "tutorials/01_robotics",
+      "title": "Newton Robotics 101: From Concepts to Manipulation",
+      "template": "templates/template.html"
+    }
+  ]
+}

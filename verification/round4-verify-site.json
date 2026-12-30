@@ -1,0 +1,26 @@
+{
+  "project": "newton",
+  "variant": "agent",
+  "stats": {
+    "expected_routes": 295,
+    "produced_routes": 295,
+    "missing_routes": 0,
+    "extra_routes": 0,
+    "pages_content_compared": 295,
+    "content_mismatches": 0,
+    "link_audit": {
+      "links_checked": 4817,
+      "anchors_checked": 2186,
+      "missing_targets": 0,
+      "issues_count": 0,
+      "issues_sample": []
+    },
+    "search_docs": 295,
+    "search_index_bytes": 1389580,
+    "issues_count": 0,
+    "issues_sample": [],
+    "seconds": 16.667
+  },
+  "issues_count": 0,
+  "issues": []
+}

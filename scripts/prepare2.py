@@ -84,7 +84,16 @@ def api_stage(manifest):
     if prev.get('sha') == model_sha and meta_path.exists() and (routes/'api'/'newton.json').exists():
         return {'changed': False, 'skipped': True, 'changed_routes': [], 'seconds': round(time.perf_counter()-t0,4)}
     model=json.loads(gzip.decompress(API_MODEL.read_bytes()))
+    old_meta=read_json(meta_path,{}) or {}
+    old_names={t.get('name') for t in old_meta.get('tracked',[]) if isinstance(t,dict) and t.get('name')}
+    new_names=set(model)
     changed_routes=[]
+    for route in sorted(old_names - new_names):
+        rf=GEN/'routes'/(route+'.json')
+        if rf.exists(): rf.unlink()
+        pub=PUBLIC/(route+'.html')
+        if pub.exists(): pub.unlink()
+        changed_routes.append(route)
     for route, rec in model.items():
         rrec={k:v for k,v in rec.items() if k in ('title','document_title','description','canonical','body','toc','has_math','has_mermaid')}
         rrec['name']=route; rrec['root']=rel_root(route); rrec['url']='/' + route + '.html'
@@ -201,14 +210,35 @@ def notebook_fingerprint(nb_path: Path, deps_sha: str, tree_sig: str):
         payload=nb_path.read_text(encoding='utf-8',errors='replace')
     return sha256_bytes(payload.encode() + deps_sha.encode() + tree_sig.encode())
 
-def notebook_stage(docs_root: Path, manifest, all_route_titles, seed_dir=None, exec_python=None, newton_repo=None, execute=False, notebook_workers=1):
+def notebook_stage(docs_root: Path, manifest, all_route_titles, seed_dir=None, exec_python=None, newton_repo=None, execute=False, notebook_workers=1, warp_preload_jobs=0):
     t0=time.perf_counter(); prev=manifest.setdefault('notebooks', {})
     nb_dir=docs_root/'tutorials'; cache_dir=GEN/'notebook-cache'; cache_dir.mkdir(parents=True, exist_ok=True)
     deps_path=ROOT/'source'/'notebook-dependencies.json'
     deps_sha=sha256_file(deps_path) if deps_path.exists() else sha256_bytes(b'{}')
     changed_routes=[]; rendered=0; executed=0; exec_seconds=0.0; images=[]; titles_changed=False
     tree_sig=tree_signature(Path(newton_repo) if newton_repo else None)
-    notebook_timings={}
+    notebook_timings={}; precompile_seconds=0.0
+    # Determine whether any notebook genuinely requires execution before precompiling Warp modules.
+    need_exec=False
+    if exec_python:
+        for p in sorted(nb_dir.glob('*.ipynb')):
+            fp=notebook_fingerprint(p, deps_sha, tree_sig)
+            cache_path=cache_dir/(p.stem+'.ipynb'); prev_entry=prev.get(p.stem, {})
+            if prev_entry.get('fingerprint')==fp and cache_path.exists():
+                continue
+            sp=(Path(seed_dir)/(p.stem+'.ipynb')) if seed_dir else None
+            if sp is not None and sp.exists() and not prev_entry.get('fingerprint'):
+                continue
+            need_exec=True; break
+    if need_exec and int(warp_preload_jobs or 0)>0:
+        helper=Path(__file__).resolve().parent/'warp_preload.py'
+        ps=time.perf_counter()
+        env={k:v for k,v in os.environ.items() if k!='NEWTON_SPHINX_BUILD'}
+        env['WARP_PRELOAD']=str(int(warp_preload_jobs))
+        r=subprocess.run([exec_python,str(helper)],capture_output=True,text=True,env=env,timeout=1800)
+        precompile_seconds=time.perf_counter()-ps
+        if r.returncode!=0:
+            raise RuntimeError('warp preload failed: '+r.stderr[-1500:])
     # Parallelise independent notebook execution when requested. Each notebook runs in its own subprocess.
     if exec_python and int(notebook_workers or 1) > 1:
         from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -308,7 +338,7 @@ def notebook_stage(docs_root: Path, manifest, all_route_titles, seed_dir=None, e
             route='tutorials/'+stem; rf=GEN/'routes'/(route+'.json')
             if rf.exists(): rf.unlink(); changed_routes.append(route)
             prev.pop(stem,None)
-    return {'changed':bool(changed_routes),'changed_routes':changed_routes,'executed':executed,'exec_seconds':round(exec_seconds,2),'notebook_timings':notebook_timings,'titles_changed':titles_changed,'seconds':round(time.perf_counter()-t0,3)}
+    return {'changed':bool(changed_routes),'changed_routes':changed_routes,'executed':executed,'exec_seconds':round(exec_seconds,2),'precompile_seconds':round(precompile_seconds,3),'notebook_timings':notebook_timings,'titles_changed':titles_changed,'seconds':round(time.perf_counter()-t0,3)}
 
 def update_chrome_and_nav(all_route_titles, manifest, changed_routes):
     # Build nav/sidebar once route titles known; rewrite only records whose chrome changed.
@@ -445,7 +475,7 @@ def track_stage(manifest, force=True):
     write_json_if_changed(ROOT/'.nift'/'tracked.json', {'tracked':tracked})
     return {'tracked':len(tracked),'seconds':round(time.perf_counter()-t0,3)}
 
-def prepare(docs_root=None, api_model=None, manifest=None, seed_dir=None, exec_python=None, newton_repo=None, stages='all', notebook_workers=1):
+def prepare(docs_root=None, api_model=None, manifest=None, seed_dir=None, exec_python=None, newton_repo=None, stages='all', notebook_workers=1, warp_preload_jobs=0):
     docs_root=Path(docs_root or ROOT/'source'/'docs'); manifest=load_manifest(ROOT) if manifest is None else manifest
     old_cfg=manifest.get('stage_config'); cfg={'docs_root':str(docs_root),'newton_repo':str(newton_repo) if newton_repo else '', 'mode':MODE}
     if old_cfg!=cfg: manifest.clear(); manifest['stage_config']=cfg
@@ -465,7 +495,7 @@ def prepare(docs_root=None, api_model=None, manifest=None, seed_dir=None, exec_p
         out['docs']=docs_stage(docs_root,manifest,all_titles)
         changed_routes+=out['docs'].get('changed_routes',[])
     if 'notebooks' in steps:
-        out['notebooks']=notebook_stage(docs_root,manifest,all_titles,seed_dir,exec_python,newton_repo,notebook_workers=notebook_workers)
+        out['notebooks']=notebook_stage(docs_root,manifest,all_titles,seed_dir,exec_python,newton_repo,notebook_workers=notebook_workers,warp_preload_jobs=warp_preload_jobs)
         changed_routes+=out['notebooks'].get('changed_routes',[])
     # reconcile title catalogue with actual route files only when routes changed
     if (GEN/'routes').exists() and (changed_routes or out.get('api',{}).get('changed') or not all_titles):
@@ -494,6 +524,6 @@ def prepare(docs_root=None, api_model=None, manifest=None, seed_dir=None, exec_p
     return out
 
 if __name__=='__main__':
-    ap=argparse.ArgumentParser(); ap.add_argument('--docs-root'); ap.add_argument('--api-model'); ap.add_argument('--seed-dir'); ap.add_argument('--exec-python'); ap.add_argument('--newton-repo'); ap.add_argument('--stage',default='all'); ap.add_argument('--notebook-workers',type=int,default=1)
-    a=ap.parse_args(); res=prepare(a.docs_root,a.api_model,seed_dir=a.seed_dir,exec_python=a.exec_python,newton_repo=a.newton_repo,stages=a.stage,notebook_workers=a.notebook_workers)
+    ap=argparse.ArgumentParser(); ap.add_argument('--docs-root'); ap.add_argument('--api-model'); ap.add_argument('--seed-dir'); ap.add_argument('--exec-python'); ap.add_argument('--newton-repo'); ap.add_argument('--stage',default='all'); ap.add_argument('--notebook-workers',type=int,default=1); ap.add_argument('--warp-preload-jobs',type=int,default=0)
+    a=ap.parse_args(); res=prepare(a.docs_root,a.api_model,seed_dir=a.seed_dir,exec_python=a.exec_python,newton_repo=a.newton_repo,stages=a.stage,notebook_workers=a.notebook_workers,warp_preload_jobs=a.warp_preload_jobs)
     print(json.dumps(res,indent=2,default=str))
